@@ -9,7 +9,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
   <img alt="Last commit" src="https://img.shields.io/github/last-commit/hasitpbhatt/awesome-ai-apps?style=for-the-badge&logo=git&logoColor=white&color=0EA5E9">
 </p>
 
-**Total: 155 AI apps across 11 categories**
+**Total: 156 AI apps across 11 categories**
 
 ## Contents
 
@@ -175,6 +175,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Gamma](https://gamma.app/)**: Turns prompts into polished presentations, documents, and webpages.
 - **[Heptabase](https://heptabase.com/)**: Visual knowledge management with AI-assisted linking.
 - **[JobEmerge](https://www.jobemerge.work)**: AI career copilot for job-fit analysis, 19-language resume translation, Markdown resume editing, and application tracking.
+- **[Kite](https://kite.new/)**: Design tool where AI agents (Claude, ChatGPT, Cursor, Codex) connect through a hosted MCP server and draw editable UI layers on the canvas your team edits.
 - **[Krisp](https://krisp.ai/)**: AI noise cancellation and voice clarity for calls.
 - **[Mem](https://mem.ai/)**: Notes workspace that auto-organizes and surfaces related information.
 - **[NotebookLM](https://notebooklm.google.com)**: Google's research assistant that answers questions from your sources.
