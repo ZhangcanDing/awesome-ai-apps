@@ -1,6 +1,6 @@
 # Contributing to awesome-ai-apps
 
-Thanks for helping keep awesome-ai-apps curated, lean, and genuinely useful. The list is deliberately small: **156 hand-picked AI apps across 11 categories** — only apps that genuinely stand out.
+Thanks for helping keep awesome-ai-apps curated, lean, and genuinely useful. The list is deliberately small: **159 hand-picked AI apps across 11 categories** — only apps that genuinely stand out.
 
 ## Before you start
 
@@ -50,7 +50,7 @@ Rules:
    Place the entry in the category that best matches its primary function. If you're unsure, open an issue and ask before editing.
 
 5. **No URL shorteners**, no tracking parameters (`?utm_*`, `ref=`), no referral codes.
-6. When you add an entry, update the app total in the README header by +1.
+6. Don't worry about the counts or category chips — they're derived from the README and synced to the header, this file, and the SVG assets automatically.
 
 ## Before you submit
 
@@ -59,7 +59,6 @@ Rules:
 - [ ] Verify the link works and points to the official product.
 - [ ] Confirm the description is accurate, one line, and matches the existing tone.
 - [ ] Confirm alphabetical placement and correct category.
-- [ ] Updated the total count in the README header (if adding an app).
 - [ ] No spam, self-promo, or affiliate links.
 
 ## Workflow
@@ -76,6 +75,7 @@ Rules:
 ## Review & merge
 
 - **All PR authors must have starred the repository.** Maintainers will verify this before merging.
+- Counts and category chips are synced by a bot after merge. If the "Generated files" check on your PR reports them as out of date, that's informational and won't block the merge — the bot fixes them on `main`.
 - Maintainers verify every link and description before merging.
 - PRs that add spam, self-promo, broken links, or out-of-order entries will be closed with a comment.
 - We aim to review submissions within a few days.

@@ -1,0 +1,36 @@
+name: Sync counts
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - CONTRIBUTING.md
+      - .github/PULL_REQUEST_TEMPLATE.md
+      - assets/*.svg
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-counts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Sync derived counts
+        run: python -m scripts.sync_counts
+      - name: Commit any changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet; then
+            echo "Counts already in sync."
+            exit 0
+          fi
+          git add README.md CONTRIBUTING.md .github/PULL_REQUEST_TEMPLATE.md assets/logo.svg assets/social-preview.svg
+          git commit -m "chore: sync counts across docs and assets"
+          git push

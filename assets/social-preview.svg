@@ -45,56 +45,52 @@
   <text x="80" y="258" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="25" fill="#C7D2FE">A curated list of the best AI applications and tools, organized by category.</text>
   <text x="80" y="298" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="25" fill="#C7D2FE">Verified links, updated regularly, and kept lean — only apps that genuinely stand out.</text>
 
-  <text x="80" y="380" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="58" font-weight="800" fill="#22D3EE">127</text>
+  <text x="80" y="380" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="58" font-weight="800" fill="#22D3EE">159</text>
   <text x="80" y="414" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#94A3B8">AI apps curated</text>
 
-  <text x="300" y="380" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="58" font-weight="800" fill="#A78BFA">10</text>
+  <text x="300" y="380" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="58" font-weight="800" fill="#A78BFA">11</text>
   <text x="300" y="414" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#94A3B8">categories</text>
 
   <text x="520" y="380" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="58" font-weight="800" fill="#34D399">MIT</text>
   <text x="520" y="414" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#94A3B8">licensed · PRs welcome</text>
 
+  <!-- category-chips:start -->
   <g font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif">
-    <rect x="80" y="452" width="216" height="50" rx="25" fill="#FFFFFF" opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <rect x="80" y="452" width="172" height="50" rx="25" fill="#FFFFFF" opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.14"/>
     <circle cx="100" cy="477" r="5" fill="#22D3EE"/>
-    <text x="116" y="483" font-size="18" font-weight="600" fill="#E2E8F0">AI Chatbots</text>
-
-    <rect x="320" y="452" width="216" height="50" rx="25" fill="#FFFFFF" opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.14"/>
-    <circle cx="340" cy="477" r="5" fill="#A78BFA"/>
-    <text x="356" y="483" font-size="18" font-weight="600" fill="#E2E8F0">AI Coding</text>
-
-    <rect x="560" y="452" width="216" height="50" rx="25" fill="#FFFFFF" opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.14"/>
-    <circle cx="580" cy="477" r="5" fill="#34D399"/>
-    <text x="596" y="483" font-size="18" font-weight="600" fill="#E2E8F0">Search &amp; Research</text>
-
-    <rect x="800" y="452" width="216" height="50" rx="25" fill="#FFFFFF" opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.14"/>
-    <circle cx="820" cy="477" r="5" fill="#F472B6"/>
-    <text x="836" y="483" font-size="18" font-weight="600" fill="#E2E8F0">AI Writing</text>
-
-    <rect x="1040" y="452" width="216" height="50" rx="25" fill="#FFFFFF" opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.14"/>
-    <circle cx="1060" cy="477" r="5" fill="#FB923C"/>
-    <text x="1076" y="483" font-size="18" font-weight="600" fill="#E2E8F0">AI Image</text>
-
-    <rect x="80" y="516" width="216" height="50" rx="25" fill="#FFFFFF" opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.14"/>
-    <circle cx="100" cy="541" r="5" fill="#F87171"/>
-    <text x="116" y="547" font-size="18" font-weight="600" fill="#E2E8F0">AI Video</text>
-
-    <rect x="320" y="516" width="216" height="50" rx="25" fill="#FFFFFF" opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.14"/>
-    <circle cx="340" cy="541" r="5" fill="#60A5FA"/>
-    <text x="356" y="547" font-size="18" font-weight="600" fill="#E2E8F0">Audio &amp; Voice</text>
-
-    <rect x="560" y="516" width="216" height="50" rx="25" fill="#FFFFFF" opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.14"/>
-    <circle cx="580" cy="541" r="5" fill="#FACC15"/>
-    <text x="596" y="547" font-size="18" font-weight="600" fill="#E2E8F0">Productivity</text>
-
-    <rect x="800" y="516" width="216" height="50" rx="25" fill="#FFFFFF" opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.14"/>
-    <circle cx="820" cy="541" r="5" fill="#2DD4BF"/>
-    <text x="836" y="547" font-size="18" font-weight="600" fill="#E2E8F0">Automation &amp; Agents</text>
-
-    <rect x="1040" y="516" width="216" height="50" rx="25" fill="#FFFFFF" opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.14"/>
-    <circle cx="1060" cy="541" r="5" fill="#E879F9"/>
-    <text x="1076" y="547" font-size="18" font-weight="600" fill="#E2E8F0">Local &amp; Open Source</text>
+    <text x="116" y="482" font-size="14" font-weight="600" fill="#E2E8F0">AI Chatbots</text>
+    <rect x="268" y="452" width="172" height="50" rx="25" fill="#FFFFFF" opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <circle cx="288" cy="477" r="5" fill="#A78BFA"/>
+    <text x="304" y="482" font-size="14" font-weight="600" fill="#E2E8F0">AI Coding</text>
+    <rect x="456" y="452" width="172" height="50" rx="25" fill="#FFFFFF" opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <circle cx="476" cy="477" r="5" fill="#34D399"/>
+    <text x="492" y="482" font-size="14" font-weight="600" fill="#E2E8F0">Search &amp; Research</text>
+    <rect x="644" y="452" width="172" height="50" rx="25" fill="#FFFFFF" opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <circle cx="664" cy="477" r="5" fill="#F472B6"/>
+    <text x="680" y="482" font-size="14" font-weight="600" fill="#E2E8F0">Search Visibility</text>
+    <rect x="832" y="452" width="172" height="50" rx="25" fill="#FFFFFF" opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <circle cx="852" cy="477" r="5" fill="#FB923C"/>
+    <text x="868" y="482" font-size="14" font-weight="600" fill="#E2E8F0">AI Writing</text>
+    <rect x="1020" y="452" width="172" height="50" rx="25" fill="#FFFFFF" opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <circle cx="1040" cy="477" r="5" fill="#F87171"/>
+    <text x="1056" y="482" font-size="14" font-weight="600" fill="#E2E8F0">AI Image</text>
+    <rect x="80" y="516" width="172" height="50" rx="25" fill="#FFFFFF" opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <circle cx="100" cy="541" r="5" fill="#60A5FA"/>
+    <text x="116" y="546" font-size="14" font-weight="600" fill="#E2E8F0">AI Video</text>
+    <rect x="268" y="516" width="172" height="50" rx="25" fill="#FFFFFF" opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <circle cx="288" cy="541" r="5" fill="#FACC15"/>
+    <text x="304" y="546" font-size="14" font-weight="600" fill="#E2E8F0">Audio &amp; Voice</text>
+    <rect x="456" y="516" width="172" height="50" rx="25" fill="#FFFFFF" opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <circle cx="476" cy="541" r="5" fill="#2DD4BF"/>
+    <text x="492" y="546" font-size="14" font-weight="600" fill="#E2E8F0">Productivity</text>
+    <rect x="644" y="516" width="172" height="50" rx="25" fill="#FFFFFF" opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <circle cx="664" cy="541" r="5" fill="#E879F9"/>
+    <text x="680" y="546" font-size="14" font-weight="600" fill="#E2E8F0">AI Agents</text>
+    <rect x="832" y="516" width="172" height="50" rx="25" fill="#FFFFFF" opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <circle cx="852" cy="541" r="5" fill="#22D3EE"/>
+    <text x="868" y="546" font-size="14" font-weight="600" fill="#E2E8F0">Open Source</text>
   </g>
+  <!-- category-chips:end -->
 
   <g>
     <rect x="80" y="574" width="470" height="44" rx="22" fill="#FFFFFF" opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/>
