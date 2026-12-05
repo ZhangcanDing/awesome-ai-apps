@@ -207,6 +207,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[MimikFlow](https://mimikflow.com/)**: AI SDR that finds hot leads from buying signals, post engagers and profile visitors, works them across LinkedIn, email and WhatsApp, finds their phone numbers for a call list, and books the meetings.
 - **[n8n](https://n8n.io/)**: Open-source workflow automation with AI integrations for 400+ apps.
 - **[OpenClaw](https://openclaw.ai/)**: Open-source personal AI assistant for messaging apps with memory and skills.
+- **[Sprites](https://www.sprites.ai/)**: AI marketing agent that runs ads across Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple, plus SEO, with every change approved by you.
 - **[Zapier](https://zapier.com/)**: AI automation connecting 6,000+ apps and services.
 
 ## Local & Open Source
