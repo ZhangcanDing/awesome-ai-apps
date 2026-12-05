@@ -204,6 +204,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[JuzPost](https://www.juzpost.com/)**: Social media scheduler that drafts and schedules posts from inside ChatGPT and Claude through its plugin and MCP server.
 - **[LangGraph](https://www.langchain.com/langgraph)**: LangChain's framework for production-grade agent workflows.
 - **[Make](https://www.make.com/)**: Visual automation for connecting apps and services.
+- **[MimikFlow](https://mimikflow.com/)**: AI SDR that finds hot leads from buying signals, post engagers and profile visitors, works them across LinkedIn, email and WhatsApp, finds their phone numbers for a call list, and books the meetings.
 - **[n8n](https://n8n.io/)**: Open-source workflow automation with AI integrations for 400+ apps.
 - **[OpenClaw](https://openclaw.ai/)**: Open-source personal AI assistant for messaging apps with memory and skills.
 - **[Zapier](https://zapier.com/)**: AI automation connecting 6,000+ apps and services.
