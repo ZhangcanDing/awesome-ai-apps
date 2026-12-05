@@ -151,6 +151,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Synthesia](https://www.synthesia.io/)**: AI avatars that present videos from text in 120+ languages.
 - **[VEED](https://www.veed.io/)**: Browser-based AI video editor for captions and repurposing.
 - **[videos.social](https://videos.social/?utm_source=hasitpbhatt-awesome-ai-apps&utm_medium=directory&utm_campaign=listing-wave-d)**: Turns blogs, PDFs, and prompts into editable faceless videos.
+- **[VideoTranslator AI](https://videotranslatorai.com/)**: Translates and dubs videos across 18 languages with BGM preservation, side-by-side subtitle timeline editing, 1080p MP4/SRT/VTT export, and a free 30-second preview.
 
 ## AI Audio & Voice
 
