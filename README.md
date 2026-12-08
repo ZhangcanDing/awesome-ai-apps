@@ -139,6 +139,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Google Veo](https://deepmind.google/technologies/veo/)**: Google's cinematic video generation with native audio.
 - **[HeyGen](https://www.heygen.com/)**: AI avatar video generation with voice cloning and multi-language support.
 - **[Higgsfield](https://higgsfield.ai/)**: Creative workspace for dynamic AI images and videos.
+- **[iArt](https://www.iart.ai/)**: Creates motion graphics videos from text prompts, refined through chat edits and exported as MP4, for logo animation, kinetic typography, and explainers.
 - **[Ideoy](https://ideoy.ai)**: AI meme video remakes — one-click viral template remakes for short-form content.
 - **[Kling AI](https://kling.ai/)**: Text-to-video generator with strong motion and character consistency.
 - **[Luma Dream Machine](https://lumalabs.ai/dream-machine)**: Generates realistic videos fast from text and images.
